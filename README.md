@@ -60,7 +60,7 @@ Project screenshots and technical documentation will be added as the lab progres
 ## Contributors
 
 - Fizza Baig
-- Precious
+- Precious Webb
 
 ## Project Status
 
