@@ -53,9 +53,31 @@ The objective is to monitor endpoint activities, analyze security events, and id
 - Technical documentation
 - Team collaboration
 
-## Screenshots & Documentation
 
-Project screenshots and technical documentation will be added as the lab progresses.
+## Screenshots & Technical Documentation
+
+### 1. Wazuh Installation and Configuration
+
+Our lab uses Wazuh as a centralized security monitoring platform. The installation includes the Wazuh Manager, Indexer, Filebeat, and Dashboard components.
+
+![Wazuh Installation](01-wazuh-installation.png)
+
+### 2. Role-Based Access Control (RBAC)
+
+We configured security role mappings to separate administrative privileges from read-only analyst access, following the principle of least privilege.
+
+![Role Mapping](02-role-mapping.png)
+
+### 3. Read-Only SOC Analyst Role
+
+We configured a read-only SOC Analyst role and mapped a user to that role as part of our access control configuration.
+
+![SOC Analyst Role](03-readonly-analyst-role.png)
+
+Additional endpoint monitoring, vulnerability analysis, security alerts, and incident investigation screenshots will be added as the project progresses.
+
+Sensitive information has been removed from the screenshots for security purposes.
+
 
 ## Contributors
 
